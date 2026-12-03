@@ -1,0 +1,2989 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* droggol_theme_common
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 19:22+0000\n"
+"PO-Revision-Date: 2026-12-03 19:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_screenshots_view_form
+msgid "540x420"
+msgstr "540x420"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "<i class=\"fa fa-exchange me-2\"/> Free returns"
+msgstr "<i class=\"fa fa-exchange me-2\"/> Devoluciones gratuitas"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "<i class=\"fa fa-life-ring me-2\"/> Free support"
+msgstr "<i class=\"fa fa-life-ring me-2\"/> Apoyo gratuito"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "<i class=\"fa fa-truck me-2\"/> Free Shipping for order over $200"
+msgstr ""
+"<i class=\"fa fa-truck me-2\"/> Envío gratis para pedidos superiores a $200"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.view_website_sale_website_form
+msgid "<i colspan=\"2\">Display on all products belong to this website</i>"
+msgstr ""
+"<i colspan=\"2\">Mostrar en todos los productos pertenecen a este sitio "
+"web</i>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+msgid ""
+"<span class=\"o_stat_value\">\n"
+"                                    Design\n"
+"                                </span>\n"
+"                                <span class=\"o_stat_text\">\n"
+"                                    Content\n"
+"                                </span>"
+msgstr ""
+"<span class=\"o_stat_value\">\n"
+"                                    Diseño\n"
+"                                </span>\n"
+"                                <span class=\"o_stat_text\">\n"
+"                                    Contenido\n"
+"                                </span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_category_mega_menu_snippet
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_category_tabs_snippet
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_tp_mega_menu_category_snippet
+msgid ""
+"<span class=\"tp-config-link fw-bold tp-cursor-pointer\">Click Here!</span> "
+"and configure snippet."
+msgstr ""
+"<span class=\"tp-config-link fw-bold tp-cursor-pointer\">¡Haz clic "
+"aquí!</span> y configura el bloque."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "<span style=\"font-weight: bolder;\">Starting at $30</span>"
+msgstr "<span style=\"font-weight: bolder;\">A partir de $30</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "<span style=\"font-weight: bolder;\">Starting at $40</span>"
+msgstr "<span style=\"font-weight: bolder;\">A partir de $40</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "About"
+msgstr "Acerca de"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Accessories"
+msgstr "Accesorios"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__clicked_type
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Action"
+msgstr "Acción"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__active
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__active
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__active
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_tree
+msgid "Add New Brand"
+msgstr "Añadir nueva marca"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Aenean"
+msgstr "Aenean"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid ""
+"Aenean <span class=\"s_badge badge text-bg-primary\"><i class=\"fa fa-"
+"star\"/>Sale</span>"
+msgstr ""
+"Aenean <span class=\"s_badge badge text-bg-primary\"><i class=\"fa fa-"
+"star\"/>Venta</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid ""
+"Aenean <span class=\"s_badge badge text-bg-warning\"><i class=\"fa fa-"
+"star\"/>Sale</span>"
+msgstr ""
+"Aenean <span class=\"s_badge badge text-bg-warning\"><i class=\"fa fa-"
+"star\"/>Venta</span>"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"After enabling this option user will only see assigned pricelist to their "
+"contact record."
+msgstr ""
+"Después de habilitar esta opción, el usuario sólo verá la lista de precios "
+"asignada a su registro de contacto."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__website_menu__dr_menu_visible_on__all
+msgid "All Devices"
+msgstr "Todos los dispositivos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"Allows users to follow up product's Add to Cart button until bottom scroll "
+"reached."
+msgstr ""
+"Permite a los usuarios seguir el botón Añadir al carrito del producto hasta "
+"llegar al pergamino inferior."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid ""
+"Allows users to install your website as an application on mobile and "
+"desktop."
+msgstr ""
+"Permite a los usuarios instalar su sitio web como una aplicación en el móvil"
+" y el escritorio."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "App Shortcuts"
+msgstr "Accesos directos de la aplicación"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid ""
+"App shortcuts help users quickly start common or recommended tasks within "
+"your web app."
+msgstr ""
+"Los atajos de aplicaciones ayudan a los usuarios a iniciar rápidamente "
+"tareas comunes o recomendadas dentro de su aplicación web."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid ""
+"Apply manual discounts on sales order lines or display discounts computed "
+"from pricelists (option to activate in the pricelist configuration)."
+msgstr ""
+"Aplique descuentos de forma manual en las líneas de las órdenes de venta o "
+"muestre los descuentos calculados desde la lista de precios (se activa la "
+"opción en la configuración de la lista de precios)."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_search
+msgid "Archived"
+msgstr "Archivado"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Article"
+msgstr "Artículo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__content_type__attribute_popup
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_search
+msgid "Attribute Guide"
+msgstr "Guía de atributos"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_attribute_value
+msgid "Attribute Value"
+msgstr "Valor del atributo"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_search
+msgid "Attributes"
+msgstr "Atributos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+#: model:ir.actions.server,name:droggol_theme_common.delete_search_report_cron_ir_actions_server
+msgid "Auto Delete Search Report"
+msgstr "Eliminar automáticamente el informe de búsquedas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Auto products fill"
+msgstr "Completar resultados con productos relacionados"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_search_suggestion__auto
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Autocomplete"
+msgstr "Autocompleto"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_search_suggestion__auto_suggestion
+msgid "Autocomplete & Suggestion"
+msgstr "Autocompleto &quot; Sugerencia"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__clicked_type__autocomplete
+msgid "Autocomplete Clicked"
+msgstr "Clic en autocompletado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__autocomplete_count
+msgid "Autocomplete Count"
+msgstr "Cantidad de opciones de autocompletado"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Autocomplete Limit"
+msgstr "Límite Autocompleto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "B2B Mode"
+msgstr "Modo B2B"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "B2b Configuration"
+msgstr "Configuración B2b"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__background_color
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__background_color
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__background_color
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Background Color"
+msgstr "Color de fondo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_ribbon__background_color_rgb
+msgid "Background Color RGB"
+msgstr "Color de fondo RGB"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_product_label__style__2
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_ribbon__theme_prime_style__2
+msgid "Badge"
+msgstr "Insignia"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+msgid "Bags"
+msgstr "Bolsas"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Bags &amp; Purses"
+msgstr "Bolsas &amp;quot; Purses"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Basic"
+msgstr "Básica"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Basic Grid"
+msgstr "Grid básico"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Behavior of load more products"
+msgstr "Comportamiento de carga más productos"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Blog"
+msgstr "Blog"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Boots"
+msgstr "Botas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Bordered"
+msgstr "Con bordes"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Bottom bar allow movement between primary destinations on the website."
+msgstr ""
+"La barra inferior permite el movimiento entre los destinos primarios en el "
+"sitio web."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Bottombar"
+msgstr "Barra inferior"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Boxed"
+msgstr "Con tabla marcada"
+
+#. module: droggol_theme_common
+#. odoo-python
+#. odoo-javascript
+#: code:addons/droggol_theme_common/models/product_attribute.py:0
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__brand_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_brand_value_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_brand_value_id
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__clicked_type__brand
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_snippet_records_collection__dr_res_model__product_attribute_value
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_form
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Brand"
+msgstr "Marca"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Brand Page"
+msgstr "Página"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_product_brand_values_action
+#: model:ir.ui.menu,name:droggol_theme_common.menu_dr_product_brand_values
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_search
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_tree
+msgid "Brands"
+msgstr "Marcas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Brands Pills"
+msgstr "Etiquetas de marcas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Buttombar Buttons"
+msgstr "Botones de la barra inferior"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__product_info_visibility__card
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Card"
+msgstr "Tarjeta"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Career"
+msgstr "Carrera"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+msgid "Cart"
+msgstr "Carrito"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Cart Flow"
+msgstr "Flujo del carrito"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Case Study"
+msgstr "Estudio de caso"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Categories Pills"
+msgstr "Etiquetas de categorías"
+
+#. module: droggol_theme_common
+#. odoo-python
+#. odoo-javascript
+#: code:addons/droggol_theme_common/models/website.py:0
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__category_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__category_ids
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Category"
+msgstr "Categoría"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__clicked_type__category
+msgid "Category Clicked"
+msgstr "Categoría Clicada"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__category_count
+msgid "Category Count"
+msgstr "Categoría Cuenta"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__dr_category_cover_image
+msgid "Category Cover Image"
+msgstr "Categoría Imagen de cobertura"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_product_public_category_label
+msgid "Category Label"
+msgstr "Categoría Label"
+
+#. module: droggol_theme_common
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_category_label_action
+#: model:ir.ui.menu,name:droggol_theme_common.menu_dr_category_label
+msgid "Category Labels"
+msgstr "Etiquetas de categoría"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_category_synonyms
+msgid "Category Search Synonyms"
+msgstr "Categoría Buscar Sinónimos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Category sidebar style"
+msgstr "Categoría estilo de barra lateral"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_product_label__style__3
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_attribute_pills_style__circle
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_ribbon__theme_prime_style__3
+msgid "Circle"
+msgstr "Círculo"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Clean"
+msgstr "Claro"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__clicked_href
+msgid "Clicked Href"
+msgstr "Href pulsado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__clicked_string
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Clicked String"
+msgstr "Cierre de clics"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid "Client Image {{0}}"
+msgstr "Imagen del cliente {{0}}"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Clothing"
+msgstr "Confección"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Coats &amp; Jackets"
+msgstr "Coats &amp;amp; Chaquetas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Collapsible attributes"
+msgstr "Atributos plegables"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Collapsible category"
+msgstr "Categoría plegable"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Company"
+msgstr "Empresa"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de configuración"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Configure Screenshots"
+msgstr "Configure Capturas de pantalla"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Configure Shortcuts"
+msgstr "Configurar atajos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Configure action buttons of product card in shop page."
+msgstr ""
+"Configurar botones de acción de la tarjeta de producto en la página de la "
+"tienda."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Configure actions and style of product card."
+msgstr "Configurar acciones y estilo de la tarjeta de producto."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Consider sale description for the product search."
+msgstr "Considere la descripción de la venta para la búsqueda del producto."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Contain"
+msgstr "Ajustar"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__content
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__content
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_search
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_tree
+msgid "Content"
+msgstr "Contenido"
+
+#. module: droggol_theme_common
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_website_content_action
+#: model:ir.ui.menu,name:droggol_theme_common.menu_dr_website_content
+msgid "Contents"
+msgstr "Contenidos"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__country_id
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Country"
+msgstr "País"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Cover"
+msgstr "Cubrir"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__create_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__create_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Dapibus"
+msgstr "Dapibus"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Date"
+msgstr "Fecha"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_attribute_pills_style__default
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_radio_image_style__default
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Default"
+msgstr "Predeterminado"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Default (1/1)"
+msgstr "Predeterminada (1/1)"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Default view mode"
+msgstr "Modo de vista predeterminado"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Define factor of how much you want to magnify."
+msgstr "Definir el factor de cuánto quieres magnificar."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Define snippet behavior."
+msgstr "Configura el comportamiento del bloque."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_document_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_document_ids
+msgid "Deprecated Documents"
+msgstr "Documentos deprecados"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_tag_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_tag_ids
+msgid "Deprecated Tags"
+msgstr "Etiquetas deprecatadas"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__description
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__description
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__description
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__description
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute_value__dr_brand_description
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_shortcuts_view_form
+msgid "Description"
+msgstr "Descripción"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_tree
+msgid "Design"
+msgstr "Diseño"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__device_type__desktop
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Desktop"
+msgstr "Escritorio"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__device_type
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Device Type"
+msgstr "Tipo de dispositivo"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__popup_style__dialog
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Dialog"
+msgstr "Diálogo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__dialog_content
+msgid "Dialog Content"
+msgstr "Contenido de diálogo"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Disable grouping of brands"
+msgstr "Desactiva agrupación de marcas"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_sale_extra_field__dr_label
+msgid "Display Label"
+msgstr "Etiqueta de pantalla"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_products_mixin__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute_value__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_pricelist_item__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_ribbon__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template_attribute_line__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template_attribute_value__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_sale_order__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__display_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_sale_extra_field__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_product_tags__dr_offer_ids
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_product_tags__dr_tab_ids
+#: model:ir.model.fields,help:droggol_theme_common.field_product_product__dr_offer_ids
+#: model:ir.model.fields,help:droggol_theme_common.field_product_product__dr_tab_ids
+#: model:ir.model.fields,help:droggol_theme_common.field_product_template__dr_offer_ids
+#: model:ir.model.fields,help:droggol_theme_common.field_product_template__dr_tab_ids
+msgid "Display in product detail page on website."
+msgstr "Mostrar en la página de detalles del producto en el sitio web."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_product_product__dr_document_ids
+#: model:ir.model.fields,help:droggol_theme_common.field_product_template__dr_document_ids
+msgid "Documents publicly downloadable from eCommerce product page."
+msgstr ""
+"Documentos descargables públicamente desde la página de productos de "
+"eCommerce."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Donec non"
+msgstr "Donec non"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Donec ultrices"
+msgstr "Donec ultrices"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_brand_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_brand_id
+msgid "Dr Brand"
+msgstr "Dr. Brand"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_brand_attribute_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_brand_attribute_ids
+msgid "Dr Brand Attribute"
+msgstr "Dr. Brand Attribute"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_has_custom_module
+msgid "Dr Has Custom Module"
+msgstr "Tiene un módulo personalizado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_is_special_menu
+msgid "Dr Is Special Menu"
+msgstr "Es un menú especial"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_offer_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_offer_ids
+msgid "Dr Offer"
+msgstr "Dr. Oferta"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_ptav_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_ptav_ids
+msgid "Dr Ptav"
+msgstr "Dr. Ptav"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_products_mixin__dr_show_out_of_stock
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_show_out_of_stock
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_show_out_of_stock
+msgid "Dr Show Out Of Stock"
+msgstr "Mostrar productos agotados"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_tab_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_tab_ids
+msgid "Dr Tab"
+msgstr "Dr. Tab"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Dresses"
+msgstr "Vestidos"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_search_report
+msgid "Droggol Search Report"
+msgstr "Informe de búsquedas de Droggol"
+
+#. module: droggol_theme_common
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_theme_config_action
+#: model:ir.model,name:droggol_theme_common.model_dr_theme_config
+#: model:ir.ui.menu,name:droggol_theme_common.dr_theme_config_menu
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_theme_config_view_tree
+msgid "Droggol Theme Config"
+msgstr "Droggol Tema Config"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__ds_synonyms_ids
+msgid "Ds Synonyms"
+msgstr "Sinónimos de búsqueda"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Duis"
+msgstr "Duis"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Duration (Hours)"
+msgstr "Duración (horas)"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Dynamic Snippets Configuration"
+msgstr "Configuración de bloques dinámicos"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_website_sale_extra_field
+msgid "E-Commerce Extra Info Shown on product page"
+msgstr ""
+"Información adicional de comercio electrónico que se muestra en la página "
+"del producto"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Empty Term"
+msgstr "Término vacío"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Enable"
+msgstr "Habilitar"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Enable Offline Page"
+msgstr "Activar la página sin conexión"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Enable Progressive Web Apps"
+msgstr "Permitir aplicaciones web progresivas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Enable advance search"
+msgstr "Realizar búsqueda anticipada"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Enable sticky add to cart"
+msgstr "Mantener visible el botón Agregar al carrito"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Etiam"
+msgstr "Etiam"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Factor"
+msgstr "Factor"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Fake"
+msgstr "Simulado"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Fake max Threshold"
+msgstr "Límite máximo simulado"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Fake min threshold"
+msgstr "Límite mínimo simulado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_sale_extra_field__field_id
+msgid "Field"
+msgstr "Campo"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Fill"
+msgstr "Rellenar"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Filter Position"
+msgstr "Posición de filtro"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Filter Style"
+msgstr "Estilo de filtro"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Flats"
+msgstr "Pisos"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+msgid "FontAwesome"
+msgstr "FontAwesome"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "For brands and categories"
+msgstr "Para marcas y categorías"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__form_factor
+msgid "Form Factor"
+msgstr "Factor de formularios"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__dr_search_formulate
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__dr_search_formulate
+msgid "Formulated Search"
+msgstr "Búsqueda Formulada"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_free_qty
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_free_qty
+msgid "Free To Use Quantity"
+msgstr "Gratis para usar la cantidad"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Fuzzy search"
+msgstr "Búsqueda por coincidencias aproximadas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "General"
+msgstr "General"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.view_website_sale_website_form
+msgid "Global"
+msgstr "Global"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Grant discounts on sales order lines"
+msgstr "Ofrezca descuentos en las líneas de las órdenes de venta"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Grid"
+msgstr "Cuadrícula"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Grid Rows"
+msgstr "Filas de la cuadrícula"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__dr_attribute_popup_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template_attribute_line__dr_attribute_popup_id
+msgid "Guide"
+msgstr "Guía"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Heels"
+msgstr "Los tacones"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Help center"
+msgstr "Centro de ayuda"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Hide attribute value if it is not matched with any product"
+msgstr "Ocultar el valor de atributo si no se corresponde con ningún producto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Hide country flag"
+msgstr "Ocultar bandera de país"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Hide extra attributes"
+msgstr "Ocultar atributos adicionales"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_highlight_menu
+msgid "Highlight Menu"
+msgstr "Menú Destacado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_highlight_menu_bg_color
+msgid "Hightlight Background Color"
+msgstr "Color de fondo de alto nivel"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_highlight_menu_text_color
+msgid "Hightlight Text Color"
+msgstr "Color de texto de alta gama"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+msgid "Home"
+msgstr "Inicio"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Horizontal (6/5)"
+msgstr "Horizontal (6/5)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_products_mixin__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute_value__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_pricelist_item__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_ribbon__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template_attribute_line__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template_attribute_value__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_sale_order__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_sale_extra_field__id
+msgid "ID"
+msgstr "ID"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__icon
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__icon
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__icon
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__icon
+msgid "Icon"
+msgstr "Icono"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Icon (192x192)"
+msgstr "Icon (192x192)"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Icon (512x512)"
+msgstr "Icon (512x512)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__dr_category_icon
+msgid "Icon Image"
+msgstr "Imagen del ícono"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+msgid ""
+"If an image is set, it will be used as the icon; otherwise, the icon field "
+"will be used."
+msgstr ""
+"Si se establece una imagen, se utilizará como icono; de lo contrario, se "
+"utilizará el campo de iconos."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"If you have large number of products this option may affect performance."
+msgstr ""
+"Si tiene un gran número de productos esta opción puede afectar el "
+"rendimiento."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__image
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__image
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__image
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute_value__image
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_radio_image_style__image
+msgid "Image"
+msgstr "Imagen"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_radio_image_style__image_compact
+msgid "Image (Compact)"
+msgstr "Imagen (Compacto)"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_attribute__dr_radio_image_style__image_text
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Image + Text"
+msgstr "Imagen + Texto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Image + Text (round)"
+msgstr "Imagen y texto (redondeados)"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Image Fill"
+msgstr "Imagen Fill"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Image Size"
+msgstr "Tamaño de la imagen"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Infinite Scroll"
+msgstr "Desplazamiento infinito"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__dr_is_brand
+msgid "Is Brand?"
+msgstr "¿Es Brand?"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_is_highlight_menu
+msgid "Is Highlight Menu?"
+msgstr "¿Es Highlight Menu?"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Jeans"
+msgstr "Pantalones"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Jewelry"
+msgstr "Joyería"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Keep it at 0 to stop auto delete"
+msgstr "Déjalo en 0 para desactivar la eliminación automática"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__key
+msgid "Key"
+msgstr "Clave"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_screenshots_view_form
+msgid "Know more"
+msgstr "Saber más"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__identifier
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_label_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__dr_category_label_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_label_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_menu_label_id
+msgid "Label"
+msgstr "Etiqueta"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_category_label_view_tree
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_menu_label_view_tree
+msgid "Labels"
+msgstr "Etiquetas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Landscape (4/3)"
+msgstr "Apaisada (4/3)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__lang_id
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Language"
+msgstr "Idioma"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+msgid "Language and Pricelist selector"
+msgstr "Selector de idiomas y lista de precios"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Language/Pricelist Selector"
+msgstr "Selector de idiomas/Pricelist"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__write_uid
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__write_date
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Layout"
+msgstr "Diseño"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Lazy Load Snippet"
+msgstr "Cargar el bloque cuando sea visible"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Left"
+msgstr "Izquierda"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Limit the number of attribute values shown"
+msgstr "Limite el número de valores de atributo mostrados"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid "Limited Collection"
+msgstr "Colección limitada"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__product_info_visibility__link
+msgid "Link"
+msgstr "Enlace"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__product_info_visibility__list
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "List"
+msgstr "Lista"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Listing"
+msgstr "Lista"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Load More Button"
+msgstr "Botón para cargar más"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Masonry"
+msgstr "Cuadros"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Max 6"
+msgstr "Max 6"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Max item you want to display in Snippet"
+msgstr "Número máximo de elementos que se mostrarán en el bloque"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Maximum sold qty you want to display."
+msgstr "Máximo vendido qty que desea mostrar."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Maximum view count you want to display."
+msgstr "Máxima vista cuenta que desea mostrar."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Mega Menu Image 01"
+msgstr "Mega Menu Imagen 01"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "Mega Menu Image 0{{0}}"
+msgstr "Mega Menu Imagen 0{{0}}"
+
+#. module: droggol_theme_common
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_website_menu_label_action
+#: model:ir.ui.menu,name:droggol_theme_common.menu_dr_website_menu_label
+msgid "Menu Labels"
+msgstr "Etiquetas de menú"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website_menu__dr_menu_visible_on
+msgid "Menu Visible On"
+msgstr "Menú Visible en"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Min 3 and Max 8"
+msgstr "Min 3 y Max 8"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Min 5 and Max 10"
+msgstr "Min 5 y Max 10"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Minimum sold qty you want to display."
+msgstr "Mínimo vendido qty que desea mostrar."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Minimum view count you want to display."
+msgstr "Cuenta de vista mínima que desea mostrar."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__device_type__mobile
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Mobile"
+msgstr "Celular"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Mode"
+msgstr "Modo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__dr_res_model
+msgid "Model"
+msgstr "Modelo"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Morbi vel"
+msgstr "Morbi vel"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__name
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_product_brand_values_view_tree
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Name"
+msgstr "Nombre"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_pwa_screenshots__form_factor__narrow
+msgid "Narrow"
+msgstr "Estrecho"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "New in"
+msgstr "Nuevo"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid "Newly Launched"
+msgstr "Nuevo lanzamiento"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "No. of values per attribute"
+msgstr "Número de valores por atributo"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Nothing"
+msgstr "Ninguno"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Notification"
+msgstr "Notificación"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Nulla vehicula"
+msgstr "Nulla vehicula"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Nullam"
+msgstr "Nullam"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid ""
+"Nullam <span class=\"s_badge badge text-bg-warning\"><i class=\"fa fa-"
+"magic\"/>Popular</span>"
+msgstr ""
+"Nullam <span class=\"s_badge badge text-bg-warning\"><i class=\"fa fa-"
+"magic\"/>Popular</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "Nullam mattis"
+msgstr "Nullam mattis"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid ""
+"Nullam mattis <span class=\"s_badge badge text-bg-success\"><i class=\"fa "
+"fa-magic\"/>Exclusive</span>"
+msgstr ""
+"Nullam mattis <span class=\"s_badge badge text-bg-success\"><i class=\"fa "
+"fa-magic\"/>Exclusivo</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "Nullam sed"
+msgstr "Nullam sed"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_pricelist_item__dr_offer_finish_msg
+msgid "Offer Finish Message"
+msgstr "Mensaje de Finalización de Oferta"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_pricelist_item__dr_offer_msg
+msgid "Offer Message"
+msgstr "Oferta Mensaje"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__dr_offer_products_ids
+msgid "Offer Products"
+msgstr "Productos de Oferta"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__dr_offer_ids
+msgid "Offers"
+msgstr "Ofertas"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__website_menu__dr_menu_visible_on__desktop
+msgid "Only Desktop"
+msgstr "Solo Escritorio"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Open Cart Sidebar"
+msgstr "Abrir panel lateral del carrito"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Opening"
+msgstr "Apertura"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+msgid "Orders"
+msgstr "Órdenes"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Overview"
+msgstr "Información general"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_activated
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_activated
+msgid "PWA Activated"
+msgstr "PWA Activado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_background_color
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_background_color
+msgid "PWA Background Color"
+msgstr "PWA Color de fondo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_icon_192
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_icon_192
+msgid "PWA Icon 192x192"
+msgstr "PWA Icono 192x192"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_icon_512
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_icon_512
+msgid "PWA Icon 512x512"
+msgstr "PWA Icono 512x512"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_name
+msgid "PWA Name"
+msgstr "Nombre de la PWA"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_offline_page
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_offline_page
+msgid "PWA Offline Page"
+msgstr "PWA Sin conexión"
+
+#. module: droggol_theme_common
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_pwa_screenshots_action
+#: model:ir.model,name:droggol_theme_common.model_dr_pwa_screenshots
+msgid "PWA Screenshots"
+msgstr "Capturas de pantalla de la PWA"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_short_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_short_name
+msgid "PWA Short Name"
+msgstr "Nombre corto de la PWA"
+
+#. module: droggol_theme_common
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_pwa_shortcuts_action
+#: model:ir.model,name:droggol_theme_common.model_dr_pwa_shortcuts
+msgid "PWA Shortcuts"
+msgstr "Atajos de PWA"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_show_install_banner
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_show_install_banner
+msgid "PWA Show Install Banner"
+msgstr "Mostrar anuncio de instalación de la PWA"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_start_url
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_start_url
+msgid "PWA Start URL"
+msgstr "PWA Inicio URL"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_theme_color
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_theme_color
+msgid "PWA Theme Color"
+msgstr "PWA Tema Color"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_version
+msgid "PWA Version"
+msgstr "Versión de la PWA"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Pager"
+msgstr "Paginación"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Parallax"
+msgstr "Desplazamiento de paralaje"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Pills Style"
+msgstr "Estilo de las etiquetas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Pills limit"
+msgstr "Límite de etiquetas"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__popup_style
+msgid "Popup Style"
+msgstr "Estilo Popup"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Portfolio"
+msgstr "Portafolio"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Portrait (4/5)"
+msgstr "Retrato (4/5)"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_pricelist_item
+msgid "Pricelist Rule"
+msgstr "Regla de la lista de precios"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Pricelist per customer"
+msgstr "Lista de precios por cliente"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Pricing"
+msgstr "Precios"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Prime"
+msgstr "Prime"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_template
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__product_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__product_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__product_ids
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_snippet_records_collection__dr_res_model__product_template
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Product"
+msgstr "Producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_attribute
+msgid "Product Attribute"
+msgstr "Atributo de producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_product_brand
+msgid "Product Brand"
+msgstr "Marca del producto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product Card"
+msgstr "Tarjeta de producto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product Card Actions"
+msgstr "Tarjetas de producto Acciones"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__clicked_type__product
+msgid "Product Clicked"
+msgstr "Producto Seguido"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product Configurator Type"
+msgstr "Tipo de configuración del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__product_count
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__product_count
+msgid "Product Count"
+msgstr "Número de productos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product Detail"
+msgstr "Detalle del producto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product Highlight Info"
+msgstr "Información del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_product_offer_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_product_offer_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_product_info_ids
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__content_type__offer_popup
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_search
+msgid "Product Info"
+msgstr "Información del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_product_label
+msgid "Product Label"
+msgstr "Etiqueta del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_product_offer
+msgid "Product Offers"
+msgstr "Ofertas de productos"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__content_type__tab
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_search
+msgid "Product Tab"
+msgstr "Tab de producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_product_tabs
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_product__dr_product_tab_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template__dr_product_tab_ids
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_product_tab_ids
+msgid "Product Tabs"
+msgstr "Tabs de producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_product_tags
+msgid "Product Tags"
+msgstr "Etiquetas de producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_template_attribute_line
+msgid "Product Template Attribute Line"
+msgstr "Línea del atributo de la plantilla del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_template_attribute_value
+msgid "Product Template Attribute Value"
+msgstr "Valor del atributo de la plantilla del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_product
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__product_variant_ids
+msgid "Product Variant"
+msgstr "Variante del producto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product View Count"
+msgstr "Vista del producto Conde"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Product navigation"
+msgstr "Navegación de productos"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_ribbon
+msgid "Product ribbon"
+msgstr "Cinta del producto"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__product_ids
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+msgid "Products"
+msgstr "Productos"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_products_mixin
+msgid "Products Mixin"
+msgstr "Productos Mixin"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Products limit"
+msgstr "Limitación de productos"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Progressive Web Apps (PWA)"
+msgstr "Aplicaciones Web progresivas (PWA)"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Proin"
+msgstr "Proin"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid ""
+"Proin <span class=\"s_badge badge text-bg-primary\"><i class=\"fa fa-"
+"star\"/>New</span>"
+msgstr ""
+"Proin <span class=\"s_badge badge text-bg-primary\"><i class=\"fa fa-"
+"star\"/>Nuevo</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid ""
+"Proin <span class=\"s_badge badge text-bg-primary\"><i class=\"fa fa-"
+"tag\"/>New</span>"
+msgstr ""
+"Proin <span class=\"s_badge badge text-bg-primary\"><i class=\"fa fa-"
+"tag\"/>Nuevo</span>"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Proin eu"
+msgstr "Proin eu"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+msgid "Proin lobortis"
+msgstr "Proin lobortis"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Prompt the user to install the PWA with a custom banner."
+msgstr "Promueve al usuario para instalar el PWA con un banner personalizado."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Quisque"
+msgstr "Quisque"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Real"
+msgstr "Real"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Recent Sales"
+msgstr "Ventas recientes"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_category_synonyms__website_id
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_product_brand__website_id
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_product_tags__website_id
+msgid "Restrict to a specific website."
+msgstr "Restringir a un sitio web específico."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Rich"
+msgstr "Rico"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Rich View"
+msgstr "Vista rica"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Right"
+msgstr "Derecha"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Rounded"
+msgstr "Redondeado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_sale_special_offer
+msgid "Sale Special Offer"
+msgstr "Venta Oferta especial"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_sale_order
+msgid "Sales Order"
+msgstr "Orden de venta"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Sandals"
+msgstr "Sandalias"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Save"
+msgstr "Guardar"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Scarves &amp; Hats"
+msgstr "Bufandas &amp;quot; Sombreros"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_screenshots_view_form
+msgid "Screenshot type must be JPG."
+msgstr "Tipo de pantalla debe ser JPG."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_screenshots
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_screenshots
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_screenshots_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_screenshots_view_tree
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Screenshots"
+msgstr "Capturas de pantalla"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Search"
+msgstr "Buscar"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__ds_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute_value__ds_name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__ds_name
+msgid "Search DS Name"
+msgstr "Búsqueda DS Nombre"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+#: model:ir.actions.act_window,name:droggol_theme_common.dr_search_report_action
+#: model:ir.ui.menu,name:droggol_theme_common.dr_search_report_menu
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_graph
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_tree
+msgid "Search Report"
+msgstr "Informe de búsqueda"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__dr_search_suggestion
+msgid "Search Suggestion Type"
+msgstr "Tipo de Sugerencia de Búsqueda"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__search_term
+msgid "Search Term"
+msgstr "Período de búsqueda"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__search_time
+msgid "Search Time"
+msgstr "Tiempo de búsqueda"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Search Visitor"
+msgstr "Buscar visitante"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Search in Description"
+msgstr "Buscar por descripción"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "See all the products at once."
+msgstr "Vea todos los productos de inmediato."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__sequence
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__sequence
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__sequence
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__sequence
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__sequence
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Set 24 if you want to show the quantity sold within the last 24 hours."
+msgstr ""
+"Set 24 si quieres mostrar la cantidad vendida dentro de las últimas 24 "
+"horas."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Shoes"
+msgstr "Zapatos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Shop"
+msgstr "Tienda"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Shop Filter"
+msgstr "Tienda Filtro"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Shop Now"
+msgstr "Comprar ahora"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+msgid "Shop Offer Image 01"
+msgstr "Tienda Imagen 01"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Shop page main layout."
+msgstr "Tienda página de diseño principal."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__short_name
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Short Name"
+msgstr "Nombre corto"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_res_config_settings__dr_pwa_shortcuts
+#: model:ir.model.fields,field_description:droggol_theme_common.field_website__dr_pwa_shortcuts
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_shortcuts_view_form
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_shortcuts_view_tree
+msgid "Shortcuts"
+msgstr "Atajos"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Shorts"
+msgstr "Pantalones cortos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show Bottombar"
+msgstr "Mostrar la barra inferior"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show Bottombar On Scroll"
+msgstr "Mostrar la barra inferior al desplazarse"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Show Custom Install Banner"
+msgstr "Mostrar Banner de instalación personalizada"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__dr_is_show_shop_search
+msgid "Show Searchbar in Shop Filter"
+msgstr "Mostrar Searchbar en la tienda Filtro"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show add to cart"
+msgstr "Mostrar el botón Agregar al carrito"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show attribute count"
+msgstr "Mostrar cuenta de atributo"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show availability filter"
+msgstr "Mostrar disponibilidad filter"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show bulk price"
+msgstr "Mostrar precio de vracs"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show category count"
+msgstr "Mostrar categoría contar"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show category link in menu sidebar"
+msgstr "Mostrar el enlace de categoría en la barra lateral del menú"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show compare"
+msgstr "Mostrar el comparador"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show fewer attribute values when page is loading"
+msgstr "Mostrar menos valores de atributo cuando la página está cargando"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show filters in sidebar"
+msgstr "Mostrar filtros en la barra lateral"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show free delivery progress in cart sidebar"
+msgstr ""
+"Mostrar el progreso de la entrega gratis en la barra lateral del carrito"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show limited attribute values"
+msgstr "Mostrar valores de atributos limitados"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show number of people watching product right now."
+msgstr "Mostrar número de personas viendo el producto ahora mismo."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"Show number of quantity sold in the past. e.g. sold within last 24 hours."
+msgstr ""
+"Mostrar número de cantidad vendida en el pasado. por ejemplo, vendida en las"
+" últimas 24 horas."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Show offline page when there is no internet."
+msgstr "Mostrar página offline cuando no hay Internet."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show product count in category sidebar"
+msgstr "Mostrar el conteo de productos en la categoría de barra lateral"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show quick view"
+msgstr "Mostrar vista rápida"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show rating"
+msgstr "Mostrar puntuación"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show rating filter"
+msgstr "Mostrar filtro de clasificación"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show secondary image"
+msgstr "Mostrar imagen secundaria"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show similar products"
+msgstr "Mostrar productos similares"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show sort and filter button on shop"
+msgstr "Mostrar el tipo y el botón de filtro en la tienda"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show stock label"
+msgstr "Mostrar etiqueta de disponibilidad"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show view switcher"
+msgstr "Mostrar el interruptor de la vista"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Show what the app looks like and what it can do."
+msgstr "Mostrar cómo es la aplicación y qué puede hacer."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Show wishlist"
+msgstr "Mostrar la lista de deseos"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Showcase"
+msgstr "Exhibición"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Shows button to see next, previous products based on product sequence."
+msgstr ""
+"Muestra el botón para ver los siguientes productos anteriores basados en la "
+"secuencia del producto."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_website_content__popup_style__sidebar
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_public_category__dr_category_sidebar_cover
+msgid "Sidebar Cover"
+msgstr "Tapa lateral"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Sidebar: Fluid"
+msgstr "Barra lateral: Fluid"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__sizes
+msgid "Sizes"
+msgstr "Tamaños"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Skirts"
+msgstr "Faldas"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Slippers"
+msgstr "Zapatillas"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Smart Autocomplete"
+msgstr "Autocompletado inteligente"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Smart Suggestion"
+msgstr "Sugerencias inteligentes"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Snippet Max Item"
+msgstr "Máximo de elementos del bloque"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_snippet_records_collection
+msgid "Snippet Records Collection"
+msgstr "Colección de registros del bloque"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"Snippet renders only when it becomes visible on the screen for frontend "
+"users"
+msgstr "El bloque se carga cuando aparece en la pantalla del visitante."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Socks"
+msgstr "Calcetines"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__website_menu__dr_highlight_menu__soft
+msgid "Soft"
+msgstr "Suave"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__website_menu__dr_highlight_menu__solid
+msgid "Solid"
+msgstr "Sólido"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_product_label__style__4
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_ribbon__theme_prime_style__4
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Square"
+msgstr "Cuadrado"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Start URL"
+msgstr "Inicio URL"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__style
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.product_attribute_view_form_inherit_droggol_theme_common
+msgid "Style"
+msgstr "Estilo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__dr_radio_image_style
+msgid "Style (Image)"
+msgstr "Estilo (Imagen)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute__dr_attribute_pills_style
+msgid "Style (Pills)"
+msgstr "Estilo (Pills)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__clicked_type__submit
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Submited"
+msgstr "Presentado"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "Suggestion"
+msgstr "Sugerencia"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_search_report__clicked_type__suggestion
+msgid "Suggestion Clicked"
+msgstr "Sugerencia Seguida"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__suggestion_count
+msgid "Suggestion Count"
+msgstr "Cuenta de sugerencia"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_template_attribute_value__dr_thumb_image
+msgid "Swatch Image"
+msgstr "Imagen de Swatch"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.product_public_category_form_view_inherit_droggol_theme_common
+msgid "Synonyms"
+msgstr "Sinónimos"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__dr_tab_products_ids
+msgid "Tab Products"
+msgstr "Productos de Tab"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__dr_tab_ids
+msgid "Tabs"
+msgstr "Pestañas"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__tag_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__tag_id
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_product_label__style__1
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__product_ribbon__theme_prime_style__1
+msgid "Tag"
+msgstr "Etiqueta"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_1
+msgid "Terms"
+msgstr "Términos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Text"
+msgstr "Texto"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Text (round)"
+msgstr "Texto (redondeado)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_label__text_color
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_public_category_label__text_color
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_menu_label__text_color
+msgid "Text Color"
+msgstr "Color del texto"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_pwa_shortcuts__url
+msgid "The URL opened when a user activates the app shortcut."
+msgstr ""
+"La URL se abrió cuando un usuario activa el acceso directo de la aplicación."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_pwa_shortcuts__name
+msgid ""
+"The human-readable label for the app shortcut when displayed to the user."
+msgstr ""
+"La etiqueta legible para el atajo de la aplicación cuando se muestra al "
+"usuario."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_pwa_shortcuts__short_name
+msgid "The human-readable label used where space is limited."
+msgstr "La etiqueta legible humana utilizada donde el espacio es limitado."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_pwa_shortcuts__description
+msgid "The human-readable purpose for the app shortcut."
+msgstr "El propósito legible para el atajo de la aplicación."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_shortcuts_view_form
+msgid "The icon must be a 192x192 PNG."
+msgstr "El icono debe ser de 192x192 PNG."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Theme Color"
+msgstr "Color del tema"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Theme Configuration"
+msgstr "Configuración del tema"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/res_config_settings.py:0
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Theme Customizations"
+msgstr "Personalizaciones temáticas"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.product_attribute_view_form_inherit_droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.product_public_category_form_view_inherit_droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.product_template_form_view_inherit_droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.view_website_sale_website_form
+msgid "Theme Prime"
+msgstr "Theme Prime"
+
+#. module: droggol_theme_common
+#: model:ir.ui.menu,name:droggol_theme_common.menu_theme_prime_config
+msgid "Theme Prime Configuration"
+msgstr "Configuración de Theme Prime"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_ribbon__theme_prime_style
+msgid "Theme Prime Style"
+msgstr "Estilo de Theme Prime"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid ""
+"These icons are used in places like the home screen, app launcher, task "
+"switcher, splash screen, etc."
+msgstr ""
+"Estos iconos se utilizan en lugares como la pantalla de inicio, lanzador de "
+"aplicaciones, conmutador de tareas, pantalla de salpicaduras, etc."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_product_ribbon__theme_prime_style
+msgid "These styles are designed specifically for Theme Prime UI."
+msgstr "Estos estilos están diseñados específicamente para Theme Prime UI."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"This option will hide product price for public users and don't allow them to"
+" place an order"
+msgstr ""
+"Esta opción ocultará el precio del producto para los usuarios públicos y no "
+"les permitirá realizar un pedido"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_offer__name
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tabs__name
+msgid "Title"
+msgstr "Título"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"To show rating filter, First you have to activate customers 'Rating' option "
+"in product detail page."
+msgstr ""
+"Para mostrar filtro de calificación, Primero tienes que activar la opción "
+"'Rating' de los clientes en la página de detalles del producto."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"To show rating, First you have to activate customers 'Rating' option in "
+"product detail page."
+msgstr ""
+"Para mostrar su calificación, primero tiene que activar la opción 'Rating' "
+"de los clientes en la página de detalles del producto."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Tweak filters behavior on shop."
+msgstr "Filtros Tweak comportamiento en la tienda."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Tweak search behavior for your website."
+msgstr "Tweak comportamiento de búsqueda para su sitio web."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Tweak your shop behavior."
+msgstr "Debilite su comportamiento de la tienda."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__content_type
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_search
+msgid "Type"
+msgstr "Tipo"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__url
+msgid "URL"
+msgstr "URL"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Underline"
+msgstr "Subrayado"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_category_synonyms__dr_search_formulate
+#: model:ir.model.fields,help:droggol_theme_common.field_product_public_category__dr_search_formulate
+msgid ""
+"Use to search multi level categories         e.g. Men Shirt (Here men and "
+"shirt are different category but will be displayed as one in smart search)"
+msgstr ""
+"Use to search multi level categories e.g. Men Shirt (Here men and shirt are "
+"different category but will be displayed as one in smart search)"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_website_content__identifier
+msgid ""
+"Used for internal purpose to identify your content. Like, In backend display"
+" in dropdown)"
+msgstr ""
+"Usado para fines internos para identificar su contenido. Como, En pantalla "
+"de backend en desplegable)"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Used in the app install prompt."
+msgstr "Se utiliza en el aviso de instalación de la aplicación."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Used on the splash screen when the application is first launched."
+msgstr ""
+"Se utiliza en la pantalla de salpicaduras cuando la aplicación se lanza por "
+"primera vez."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Used on the user's home screen, launcher, or other places."
+msgstr ""
+"Se utiliza en la pantalla de inicio del usuario, el lanzador u otros "
+"lugares."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Used on toolbar, and may be in the app's preview in task switchers."
+msgstr ""
+"Utilizado en la barra de herramientas, y puede estar en la vista previa de "
+"la aplicación en los conmutadores de tareas."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__user_id
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_search_report_view_search
+msgid "User"
+msgstr "Usuario"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.xml:0
+msgid "User Guide"
+msgstr "Guía del usuario"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__value
+msgid "Value"
+msgstr "Valor"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_product_attribute_value__dr_image
+msgid "Value Image"
+msgstr "Valor Imagen"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_snippet_records_collection__dr_res_model__product_product
+msgid "Variant"
+msgstr "Variante"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Vertical (2/3)"
+msgstr "Vertical (2/3)"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "View all products"
+msgstr "Ver todos los productos"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_website_content__product_info_visibility
+msgid "Visibility"
+msgstr "Visibilidad"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_3
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_5
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_6
+msgid "Vivamus"
+msgstr "Vivamus"
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_2
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.s_mega_menu_prime_4
+msgid "Want to explore our products?"
+msgstr "¿Quieres explorar nuestros productos?"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_website
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_category_synonyms__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_brand__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_product_tags__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_screenshots__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_pwa_shortcuts__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_search_report__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_snippet_records_collection__website_id
+#: model:ir.model.fields,field_description:droggol_theme_common.field_dr_theme_config__website_id
+msgid "Website"
+msgstr "Sitio web"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_website_content
+msgid "Website Content"
+msgstr "Contenido del sitio web"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_website_menu
+msgid "Website Menu"
+msgstr "Menú del sitio web"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_dr_website_menu_label
+msgid "Website Menu Label"
+msgstr "Menú Web Label"
+
+#. module: droggol_theme_common
+#: model:ir.model,name:droggol_theme_common.model_product_public_category
+msgid "Website Product Category"
+msgstr "Categoría del producto de sitio web"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid ""
+"When products does not match search term, this option will try to fill "
+"associated products."
+msgstr ""
+"Cuando los productos no coinciden con el término de búsqueda, esta opción "
+"tratará de llenar los productos asociados."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_pwa_screenshots__form_factor__wide
+msgid "Wide"
+msgstr "Amplio"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "WideScreen (16/9)"
+msgstr "Panorámica (16/9)"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/website.py:0
+msgid "Wishlist"
+msgstr "Lista de deseos"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "You can change behaviour of sidebars."
+msgstr "Puedes cambiar el comportamiento de las barras laterales."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "You can change how products are being added in cart."
+msgstr ""
+"Usted puede cambiar cómo se están agregando los productos en el carrito."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_website_content_view_form
+msgid "You can find icon at"
+msgstr "Usted puede encontrar icono en"
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_dr_website_content__image
+msgid "You can upload an image that will be used as icon."
+msgstr "Puedes subir una imagen que se utilizará como icono."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields,help:droggol_theme_common.field_product_attribute_value__image
+msgid ""
+"You can upload an image that will be used as the color of the attribute "
+"value."
+msgstr "Puede subir una imagen que se use como color del valor del atributo."
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/sale_order.py:0
+msgid "You have no access."
+msgstr "No tienes acceso."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.res_config_settings_view_form
+msgid "Your application will start from this URL when it is launched."
+msgstr "Su aplicación comenzará desde esta URL cuando se inicie."
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Zoom Product Images"
+msgstr "Imágenes de producto de zoom"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "Zoom product images in product detail page and quick view."
+msgstr ""
+"Ampliar imágenes de producto en la página de detalles del producto y la "
+"vista rápida."
+
+#. module: droggol_theme_common
+#: model_terms:ir.ui.view,arch_db:droggol_theme_common.dr_pwa_screenshots_view_form
+msgid "about screenshots."
+msgstr "sobre capturas de pantalla."
+
+#. module: droggol_theme_common
+#: model:ir.model.fields.selection,name:droggol_theme_common.selection__dr_snippet_records_collection__dr_res_model__product_public_category
+msgid "category"
+msgstr "categoría"
+
+#. module: droggol_theme_common
+#. odoo-javascript
+#: code:addons/droggol_theme_common/static/src/js/theme_config/theme_config.js:0
+msgid "days"
+msgstr "días"
+
+#. module: droggol_theme_common
+#. odoo-python
+#: code:addons/droggol_theme_common/models/res_config_settings.py:0
+msgid "name"
+msgstr "nombre"
